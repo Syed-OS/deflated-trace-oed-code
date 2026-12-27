@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Code for: Deflated stochastic trace estimation over experimental designs: uniform guarantees and a rank threshold for certified correction"
+type: software
+authors:
+  - family-names: Ahamed
+    given-names: Syed Mahir
+repository-code: "https://github.com/Syed-OS/deflated-trace-oed-code"
+license: MIT
+date-released: 2026-12-26
+keywords:
+  - optimal experimental design
+  - Bayesian inverse problems
+  - stochastic trace estimation
+  - deflation
+  - sample average approximation
+preferred-citation:
+  type: article
+  title: "Deflated stochastic trace estimation over experimental designs: uniform guarantees and a rank threshold for certified correction"
+  authors:
+    - family-names: Ahamed
+      given-names: Syed Mahir
+  status: submitted
+  year: 2026
